@@ -1,0 +1,9 @@
+/Users/dylan.bassey/Documents/Developer Roadmap/cli-task-tracker/clitasktracker/src/main/java/com/cli/tasktracker/actions/add.java
+/Users/dylan.bassey/Documents/Developer Roadmap/cli-task-tracker/clitasktracker/src/main/java/com/cli/tasktracker/actions/delete.java
+/Users/dylan.bassey/Documents/Developer Roadmap/cli-task-tracker/clitasktracker/src/main/java/com/cli/tasktracker/actions/list.java
+/Users/dylan.bassey/Documents/Developer Roadmap/cli-task-tracker/clitasktracker/src/main/java/com/cli/tasktracker/JsonHandler.java
+/Users/dylan.bassey/Documents/Developer Roadmap/cli-task-tracker/clitasktracker/src/main/java/com/cli/tasktracker/actions/update.java
+/Users/dylan.bassey/Documents/Developer Roadmap/cli-task-tracker/clitasktracker/src/main/java/com/cli/tasktracker/actions/markInProgress.java
+/Users/dylan.bassey/Documents/Developer Roadmap/cli-task-tracker/clitasktracker/src/main/java/com/cli/tasktracker/App.java
+/Users/dylan.bassey/Documents/Developer Roadmap/cli-task-tracker/clitasktracker/src/main/java/com/cli/tasktracker/actions/init.java
+/Users/dylan.bassey/Documents/Developer Roadmap/cli-task-tracker/clitasktracker/src/main/java/com/cli/tasktracker/actions/markDone.java
